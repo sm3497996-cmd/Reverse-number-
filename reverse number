@@ -1,0 +1,12 @@
+def reverse_number(n):
+    return int(str(n)[::-1])
+def main():
+    N = int(input()) #number of test cases
+    for _ in range(N):
+        a,b = map(int, input().split())
+        rev_a = reverse_number(a)
+        rev_b = reverse_number(b)
+        result = reverse_number(rev_a + rev_b)
+        print(result)
+if __name__ == "__main__":
+       main()
